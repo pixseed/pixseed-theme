@@ -1,0 +1,14 @@
+<p class="seed-card">{{name}}</p>
+
+<section class="catalogue" aria-label="Catalogue">
+  {{#each graines}}
+    <article data-stock="{{stock}}">
+      <h2>{{name}}</h2>
+      {{#if stock}}
+        <p>{{stock}} graines disponibles</p>
+      {{else}}
+        <p>Épuisé</p>
+      {{/if}}
+    </article>
+  {{/each}}
+</section>

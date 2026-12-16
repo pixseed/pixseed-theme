@@ -1,0 +1,82 @@
+body[data-vscode-theme-id="PixSeed"] {
+  --pixseed-markdown-heading: #ff63b4;
+  --pixseed-markdown-quote-border: #8296ff;
+  --pixseed-markdown-inline-code: #e9ff7d;
+  --pixseed-markdown-link: #58e3bb;
+  --pixseed-markdown-keyword: #e174ff;
+  --pixseed-markdown-string: #56d5e7ab;
+  --pixseed-markdown-variable: #a2f5f9;
+  --pixseed-markdown-comment: #8d8d9c;
+  --pixseed-markdown-surface: var(--vscode-editorWidget-background);
+  --pixseed-markdown-border: var(--vscode-editorWidget-border);
+}
+
+body[data-vscode-theme-id="PixSeed"] :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--pixseed-markdown-heading);
+}
+
+body[data-vscode-theme-id="PixSeed"] :is(h1, h2) {
+  border-bottom-color: var(--pixseed-markdown-border);
+}
+
+body[data-vscode-theme-id="PixSeed"] blockquote {
+  background-color: var(--pixseed-markdown-surface);
+  border-left: 3px solid var(--pixseed-markdown-quote-border);
+}
+
+body[data-vscode-theme-id="PixSeed"] a[href] {
+  color: var(--pixseed-markdown-link);
+}
+
+body[data-vscode-theme-id="PixSeed"] :not(pre) > code {
+  color: var(--pixseed-markdown-inline-code);
+  background-color: var(--pixseed-markdown-surface);
+  border-radius: 0.25em;
+  padding: 0.1em 0.3em;
+}
+
+body[data-vscode-theme-id="PixSeed"] pre {
+  background-color: var(--pixseed-markdown-surface);
+  border: 1px solid var(--pixseed-markdown-border);
+  border-radius: 0.4em;
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-keyword, .hljs-meta-keyword) {
+  color: var(--pixseed-markdown-keyword);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-number, .hljs-literal, .hljs-title, .hljs-built_in) {
+  color: var(--pixseed-markdown-inline-code);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-string, .hljs-meta-string) {
+  color: var(--pixseed-markdown-string);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-attr, .hljs-variable, .hljs-property) {
+  color: var(--pixseed-markdown-variable);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-comment, .hljs-quote) {
+  color: var(--pixseed-markdown-comment);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-type, .hljs-title.class_) {
+  color: var(--pixseed-markdown-quote-border);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre :is(.hljs-regexp, .hljs-tag .hljs-name) {
+  color: var(--pixseed-markdown-heading);
+}
+
+body[data-vscode-theme-id="PixSeed"] pre .hljs-tag .hljs-attr {
+  color: var(--pixseed-markdown-link);
+}
+
+body[data-vscode-theme-id="PixSeed"] th {
+  background-color: var(--pixseed-markdown-surface);
+}
+
+body[data-vscode-theme-id="PixSeed"] :is(th, td) {
+  border-bottom-color: var(--pixseed-markdown-border);
+}

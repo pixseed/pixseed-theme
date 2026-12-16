@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "jsx": "preserve",
+    "strict": true,
+    "noEmit": true,
+    "types": []
+  },
+  "files": ["jsx-sample.d.ts", "sample.ts", "sample.tsx"]
+}

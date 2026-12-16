@@ -1,0 +1,20 @@
+.seed-card:hover {
+  --accent: #56d5e7;
+  color: var(--accent);
+  padding: 8px;
+  display: grid;
+  background-image: url("seed.svg");
+}
+
+.seed-card[data-stock="0"] {
+  opacity: 0.6;
+  border: 1px solid currentColor;
+}
+
+@media (min-width: 48rem) {
+  .catalogue {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}

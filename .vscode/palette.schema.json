@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" }
+  },
+  "additionalProperties": {
+    "type": "string",
+    "format": "color-hex",
+    "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"
+  }
+}

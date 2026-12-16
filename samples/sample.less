@@ -1,0 +1,20 @@
+@accent: #56d5e7;
+
+#catalogue {
+  color: @accent;
+  &:hover {
+    display: grid;
+  }
+}
+
+.carte(@stock) when (@stock > 0) {
+  border: 1px solid @accent;
+  padding: 8px;
+}
+
+.seed-card {
+  .carte(12);
+  &[data-stock="0"] {
+    opacity: 0.6;
+  }
+}

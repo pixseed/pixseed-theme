@@ -1,0 +1,20 @@
+$accent: #56d5e7;
+$total: 2*3;
+
+.seed-card {
+  color: $accent;
+  &--active {
+    display: grid;
+  }
+}
+
+$stocks: (menthe: 12, basilic: 0);
+
+@each $nom, $stock in $stocks {
+  .seed-card--#{$nom} {
+    border: 1px solid $accent;
+    @if $stock == 0 {
+      opacity: 0.6;
+    }
+  }
+}

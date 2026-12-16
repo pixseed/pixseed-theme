@@ -1,0 +1,9 @@
+[info] Catalogue chargé
+[warn] Stock faible
+[error] Graine introuvable
+[debug] Lecture du catalogue
+
+[info] Ouverture du catalogue stock=12 lots=2
+[debug] Filtre actif minimum=1
+[warn] Stock faible graine=Basilic stock=0
+[info] Catalogue filtré disponibles=1

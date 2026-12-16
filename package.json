@@ -1,0 +1,24 @@
+{
+  "name": "pixseed-theme",
+  "displayName": "PixSeed Theme",
+  "description": "Thème de couleurs PixSeed pour Visual Studio Code.",
+  "version": "0.0.1",
+  "publisher": "pixseed-local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Themes"],
+  "scripts": {
+    "build:theme": "node ./scripts/build-theme.mjs"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "PixSeed",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pixseed-color-theme.json"
+      }
+    ],
+    "markdown.previewStyles": ["./styles/markdown-preview.css"]
+  }
+}
