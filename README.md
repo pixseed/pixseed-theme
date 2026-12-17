@@ -2,6 +2,13 @@
 
 PixSeed is a dark theme for Visual Studio Code with a midnight-blue background and pink, mint, and lemon-yellow accents.
 
+![Version 1.0.0](https://img.shields.io/badge/Version-1.0.0-32abd4?style=flat)
+![VS Code 1.85+](https://img.shields.io/badge/VSCode-1.85+-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Status Active](https://img.shields.io/badge/Status-Active-success?style=flat)
+![Build Stable](https://img.shields.io/badge/Build-Stable-blueviolet?style=flat)
+![License MIT](https://img.shields.io/badge/License-MIT-6C7484?style=flat)
+[![VS Code Marketplace](https://img.shields.io/badge/VSCode_Marketplace-Link-007ACC?style=flat&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=cedrickernec.pixseed-theme)
+
 ## Features
 
 - Syntax highlighting that distinguishes tags, attributes, and function names.

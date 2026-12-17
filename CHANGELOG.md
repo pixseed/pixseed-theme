@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.0.1
+## 1.0.0
 
 - Initial release of PixSeed, a dark theme for Visual Studio Code.
 - Syntax highlighting for markup, stylesheets, and programming languages.

@@ -2,7 +2,7 @@
   "name": "pixseed-theme",
   "displayName": "PixSeed Theme",
   "description": "A midnight-blue theme for Visual Studio Code with pink, mint, and lemon accents and a styled Markdown preview.",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "publisher": "cedrickernec",
   "publisherDisplayName": "PixSeed",
   "author": {
