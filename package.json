@@ -1,13 +1,40 @@
 {
   "name": "pixseed-theme",
   "displayName": "PixSeed Theme",
-  "description": "Thème de couleurs PixSeed pour Visual Studio Code.",
+  "description": "A midnight-blue theme for Visual Studio Code with pink, mint, and lemon accents and a styled Markdown preview.",
   "version": "0.0.1",
-  "publisher": "pixseed-local",
+  "publisher": "cedrickernec",
+  "publisherDisplayName": "PixSeed",
+  "author": {
+    "name": "PixSeed",
+    "url": "https://github.com/pixseed"
+  },
+  "license": "MIT",
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Themes"],
+  "categories": [
+    "Themes"
+  ],
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pixseed/pixseed-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pixseed/pixseed-theme/issues"
+  },
+  "homepage": "https://github.com/pixseed/pixseed-theme",
+  "keywords": [
+    "dark theme",
+    "midnight blue",
+    "syntax highlighting",
+    "markdown preview"
+  ],
+  "galleryBanner": {
+    "color": "#18182F",
+    "theme": "dark"
+  },
   "scripts": {
     "build:theme": "node ./scripts/build-theme.mjs"
   },
@@ -19,6 +46,8 @@
         "path": "./themes/pixseed-color-theme.json"
       }
     ],
-    "markdown.previewStyles": ["./styles/markdown-preview.css"]
+    "markdown.previewStyles": [
+      "./styles/markdown-preview.css"
+    ]
   }
 }
